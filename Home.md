@@ -24,7 +24,7 @@ You can use the base of this project as you wish to build your own builder, for 
 * [[Installation and Download|installation-download]]
 * [[Selecting my team|selecting-team]]
 * [[Leaders' powers|leaders-powers]]
-* [[Saving & Loading|saving-loading]
+* [[Saving & Loading|saving-loading]]
 * [[Printing my team|printing]]
 * [[Customizing the builder|customize]] (also enhancing the Supremes' data)
 
