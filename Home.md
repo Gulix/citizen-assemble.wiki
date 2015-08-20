@@ -21,11 +21,11 @@ You can use the base of this project as you wish to build your own builder, for 
 
 # How to use Citizen Assemble ?
 
-* [Installation and Download|installation-download]
-* [Selecting my team|selecting-team]
-* [Leaders' powers|leaders-powers]
-* [Saving & Loading|saving-loading]
-* [Printing my team|printing]
-* [Customizing the builder|customize] (also enhancing the Supremes' data)
+* [[Installation and Download|installation-download]]
+* [[Selecting my team|selecting-team]]
+* [[Leaders' powers|leaders-powers]]
+* [[Saving & Loading|saving-loading]
+* [[Printing my team|printing]]
+* [[Customizing the builder|customize]] (also enhancing the Supremes' data)
 
 > My mother tongue is french, so please excuse my bad english, and don't mind to correct it !
