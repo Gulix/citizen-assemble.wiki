@@ -12,5 +12,5 @@ So the first step is to select the type of team you want. In the top left corner
 
 Once you have chosen what kind of team you are creating, you can filter the Supremes displayed. Many filters are available on top of the Supremes' list :
 * Filter by Faction
-* * *Without* means all the independent Supremes, not affiliated with any faction
-* * *Without (including Freelance)* means all the independent Supremes plus the Freelancers. 
+** *Without* means all the independent Supremes, not affiliated with any faction
+** *Without (including Freelance)* means all the independent Supremes plus the Freelancers. 
