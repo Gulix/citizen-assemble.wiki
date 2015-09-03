@@ -22,7 +22,7 @@ You can use the base of this project as you wish to build your own builder, for 
 # How to use Citizen Assemble ?
 
 * [[Installation and Download|installation-&-download]]
-* [[Selecting my team|selecting-team]]
+* [[Selecting your team|selecting-team]]
 * [[Leaders' powers|leaders-powers]]
 * [[Saving & Loading|saving-loading]]
 * [[Printing my team|printing]]
